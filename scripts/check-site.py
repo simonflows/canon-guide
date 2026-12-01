@@ -17,9 +17,6 @@ PUBLIC = (
     *PAGES,
     ".nojekyll",
     "assets/site.css",
-    "assets/motion.js",
-    "assets/relief.webp",
-    "assets/mark.png",
     "assets/onest-cyrillic.woff2",
     "assets/onest-latin.woff2",
     "assets/Onest-OFL.txt",
@@ -85,6 +82,8 @@ def check():
         page.close()
         if page.language != "ru" or page.tags["main"] != 1 or page.tags["h1"] != 1 or page.tags["title"] != 1:
             raise ValueError(f"Invalid language or landmarks in {page_name}")
+        if page.tags["script"]:
+            raise ValueError(f"The public guide is static: {page_name}")
         duplicates = [node for node, count in page.ids.items() if count > 1]
         if duplicates or set(page.references) - page.ids.keys():
             raise ValueError(f"Invalid IDs or accessible references in {page_name}")

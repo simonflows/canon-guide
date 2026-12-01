@@ -3,71 +3,155 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Как устроены карточки, версии источников, доступ и согласование материалов в Каноне.">
-  <meta name="theme-color" content="#f5f4ef">
-  <title>Как устроен Канон</title>
-  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <meta name="description" content="Как в Каноне связаны права доступа, утверждённые версии, проверка ответов ИИ и личные черновики.">
+  <meta name="theme-color" content="#f1f5f8">
+  <title>Техническое устройство Канона</title>
   <link rel="stylesheet" href="./assets/site.css">
 </head>
 <body>
   <a class="skip-link" href="#main">К содержанию</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="./index.html"><img src="./assets/mark.png" alt="" width="40" height="40">Канон</a>
-      <nav aria-label="Разделы путеводителя">
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="./index.html" aria-label="Канон, обзор">Канон</a>
+      <nav class="page-nav" aria-label="Страницы путеводителя">
         <a href="./index.html">Обзор</a>
-        <a href="./technical.html" aria-current="page">Технические детали</a>
+        <a href="./technical.html" aria-current="page">Техническое устройство</a>
       </nav>
+      <a class="masthead-action" href="https://canon.midis.ru/">Открыть Канон</a>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="wrap technical-hero" aria-labelledby="technical-title">
-      <p class="context">Технические детали</p>
-      <h1 id="technical-title">Как устроен Канон</h1>
-      <p class="lead">Карточка связывает сведения с редакцией источника. По этой записи редактор может проверить, откуда взялась формулировка в статье.</p>
-      <a class="button secondary" href="./index.html">Назад к обзору</a>
-    </section>
-
-    <section class="technical-route section" aria-labelledby="route-title">
-      <div class="wrap">
-        <p class="context">Работает в 1.2.0</p>
-        <h2 id="route-title">От источника до согласования</h2>
-        <p class="body-text intro">Откройте любой шаг, чтобы узнать, что происходит на нём.</p>
-        <ol class="technical-steps" role="list">
-          <li><details open><summary>Карточка</summary><p>Сотрудник вуза вносит сведения о проекте или объекте. Карточка связывает описание с источником.</p></details></li>
-          <li><details><summary>Версия источника</summary><p>Уполномоченный сотрудник подтверждает нужную редакцию. История сохраняет предыдущие редакции.</p></details></li>
-          <li><details><summary>Черновик</summary><p>Редактор готовит статью по выбранным сведениям. Ссылка ведёт к редакции источника, на которой основан текст.</p></details></li>
-          <li><details><summary>Проверка и согласование</summary><p>Редактор сверяет текст с источниками. Сотрудник с правом согласования принимает решение по статье.</p></details></li>
-        </ol>
-        <p class="body-text demo-note">Сведения вносят в карточку, затем подтверждают источник. На его основе готовят черновик, проверяют формулировки и согласуют статью.</p>
+    <section class="hero tech-hero" aria-labelledby="technical-title">
+      <div class="frame hero-inner">
+        <div class="hero-copy">
+          <p class="subject">Техническое описание</p>
+          <h1 id="technical-title">Как устроен Канон</h1>
+          <p class="lead">Сервер проверяет, кто запрашивает сведения, выбирает действующие версии источников и сверяет ответ модели. Ответственные утверждают карточки, а редакция вычитывает материалы.</p>
+          <div class="actions"><a class="button" href="#architecture">Схема архитектуры</a><a class="button button-outline" href="./index.html#roles">Роли и права</a></div>
+          <p class="hero-status"><strong>1.3.0</strong> в разработке на основе принятой версии <strong>1.2.0</strong></p>
+        </div>
+        <figure class="scheme hero-scheme" aria-labelledby="tech-map-caption">
+          <figcaption class="scheme-caption" id="tech-map-caption"><span>Что контролирует рабочий сервер</span></figcaption>
+          <div class="hero-map">
+            <ol class="map-route" role="list">
+              <li><span class="map-index" aria-hidden="true">01</span><div class="map-box"><strong>Личность и полномочия</strong><span>Текущая сессия, роль и принадлежность к вузу</span></div></li>
+              <li><span class="map-index" aria-hidden="true">02</span><div class="map-box"><strong>Основания и версии</strong><span>Утверждённые сведения и разрешённые выдержки</span></div></li>
+              <li><span class="map-index" aria-hidden="true">03</span><div class="map-box"><strong>Ответ Яндекс AI Studio</strong><span>Структура, версии и смысл утверждений проверяются повторно</span></div></li>
+              <li><span class="map-index" aria-hidden="true">04</span><div class="map-box map-end"><strong>Сохранение по решению автора</strong><span>Личный черновик или переход в редактор статьи</span></div></li>
+            </ol>
+          </div>
+        </figure>
       </div>
     </section>
 
-    <section class="wrap section technical-notes" aria-labelledby="roles-title">
-      <h2 id="roles-title">Роли, история и доступ</h2>
-      <dl class="explain-list">
-        <div><dt>Кто подтверждает</dt><dd>За сведения отвечает сотрудник с нужным правом. Согласование сведений и согласование статьи — отдельные решения.</dd></div>
-        <div><dt>Что остаётся в истории</dt><dd>Связь с нужной редакцией источника остаётся доступной при проверке материала. Плановый показатель показывает цель, фактический — подтверждённый результат за период.</dd></div>
-        <div><dt>Кто что видит</dt><dd>Канон работает как веб-приложение. Доступ к рабочим материалам определяется ролью. Этот путеводитель открыт отдельно от рабочего сервиса и показывает учебный пример.</dd></div>
-      </dl>
-    </section>
+    <nav class="chapter-nav" aria-label="На этой странице">
+      <div class="frame chapter-links"><a href="#architecture">Контур приложения</a><a href="#storage">Хранилища</a><a href="#evidence">Основания</a><a href="#failures">Отказ и смена версии</a><a href="#privacy">Личные материалы</a><a href="#external">Внешняя проверка</a></div>
+    </nav>
 
-    <section class="wrap section technical-notes planned" aria-labelledby="planned-title">
-      <p class="context">Запланировано для 1.3.0</p>
-      <h2 id="planned-title">Что добавится в рабочий процесс</h2>
-      <dl class="explain-list">
-        <div><dt>Совместный проект</dt><dd>Планируется одна карточка для папок обоих вузов. Если для новой редакции требуются оба подтверждения, до второго действует прежняя утверждённая редакция. <a href="./index.html#example">Посмотреть учебный пример</a>.</dd></div>
-        <div><dt>Личные черновики</dt><dd>Черновики постов и сценариев увидит только их автор. Отправка или публикация материала потребует отдельного действия редакции.</dd></div>
-        <div><dt>Разбор документов</dt><dd>Сотрудник сможет извлечь сведения из документа и предложить карточку. Официальной запись станет после согласования.</dd></div>
-      </dl>
-      <div class="actions">
-        <a class="button primary" href="./index.html">Назад к обзору</a>
-        <a class="button secondary" href="https://canon.midis.ru/">Открыть Канон</a>
-      </div>
-    </section>
+    <div class="frame chapters">
+      <section class="chapter" id="architecture" aria-labelledby="architecture-title">
+        <div class="chapter-heading">
+          <h2 id="architecture-title">Контур приложения и агента</h2>
+          <p>Проектная схема 1.3.0. Существующее согласование карточек и статей остаётся самостоятельным рабочим процессом.</p>
+        </div>
+        <figure class="scheme architecture" aria-labelledby="architecture-caption">
+          <figcaption class="scheme-caption" id="architecture-caption"><span>Прохождение запроса от задания до проверки человеком</span></figcaption>
+          <div class="architecture-body">
+            <ol class="lane" role="list">
+              <li><div class="node"><b>Интерфейс редактора</b><span>Пользователь выбирает задачу, вводит бриф и указывает возможные основания.</span></div></li>
+              <li><div class="node"><b>Серверная сессия и права</b><span>Сервер определяет владельца, роль и вуз. Доступ проверяется при запуске и продолжении работы.</span></div></li>
+              <li><div class="exchange">
+                <div class="node node-question"><b>Серверные инструменты и версии</b><span>Найти утверждённые карточки, прочитать разрешённые поля, проверить цитаты или предложить совместимую правку.</span></div>
+                <div class="exchange-link"><span aria-hidden="true">⇄</span><small>Поля и предложения</small></div>
+                <div class="node node-cloud"><b>Яндекс AI Studio</b><span>Модель получает выбранные фрагменты и возвращает вызов разрешённого инструмента или структурированный ответ.</span></div>
+              </div></li>
+              <li><div class="node"><b>Схема ответа и проверка фактов</b><span>Сервер перечитывает доступные версии и сверяет формулировки. Пробелы показаны отдельными вопросами.</span></div></li>
+              <li><div class="node node-success"><b>Подтверждённое пользователем сохранение</b><span>Пост, сценарий или результат навыка сохраняется лично. Предложение для статьи переносится в действующий редактор с подтверждением автора.</span></div></li>
+              <li><div class="node"><b>Редакционная вычитка</b><span>Автор сверяет текст с источниками. Статью он передаёт по действующему маршруту согласования, а дальнейшую работу с личным постом или сценарием выполняет вручную.</span></div></li>
+            </ol>
+          </div>
+        </figure>
+        <p class="note">Модель предлагает действия. Сервер выполняет разрешённые операции и ограничивает их выбранным заданием. Право изменить карточку, согласовать статью или разместить материал определяется рабочим процессом и явным действием человека.</p>
+      </section>
+
+      <section class="chapter" id="storage" aria-labelledby="storage-title">
+        <div class="chapter-heading">
+          <h2 id="storage-title">Где находятся данные</h2>
+          <p>Рабочее приложение, файловая выгрузка и открытая презентация решают разные задачи.</p>
+        </div>
+        <div class="storage-grid">
+          <article><h3>Рабочая база данных</h3><p>Хранит карточки, редакции, сведения о согласовании и рабочие статьи. Для личных форматов 1.3.0 предусмотрено отдельное хранилище с привязкой к владельцу и собственной историей редакций.</p></article>
+          <article><h3>Яндекс Диск</h3><p>Принимает предусмотренные рабочим процессом выгрузки. Утверждение и фактическую версию определяет запись в базе. Состояние выгрузки отслеживается отдельно.</p></article>
+          <article><h3>GitHub Pages</h3><p>Показывает две публичные страницы с учебным примером. Они работают как статичные файлы и ведут в отдельное приложение по обычной ссылке.</p></article>
+        </div>
+      </section>
+
+      <section class="chapter" id="evidence" aria-labelledby="evidence-title">
+        <div class="chapter-heading">
+          <h2 id="evidence-title">Что считается основанием</h2>
+          <p>Редактор проверяет тезис по действующей версии источника и точному месту, где этот тезис подтверждается.</p>
+        </div>
+        <dl class="reference-list">
+          <div><dt>Утверждённая карточка</dt><dd>Сервер выбирает доступные для обработки поля действующей редакции. Для чисел и дат сохраняется исходный контекст, включая различие между планом и фактом.</dd></div>
+          <div><dt>Официальный документ</dt><dd>Если карточка или показатель опираются на документ, ссылка ведёт к учтённой редакции и, где применимо, к определённому пункту. Неподтверждённые показатели исключаются из набора фактов.</dd></div>
+          <div><dt>Материал редакции</dt><dd>Утверждённый блок статьи можно использовать как пример подачи. Бриф, свой черновик или выбранный отрывок файла дают контекст задачи. Сами утверждения сверяют по актуальным карточкам.</dd></div>
+          <div><dt>Публичная площадка</dt><dd>Материал сайта служит наблюдением о площадке: какие темы там публикуют и где находится нужная рубрика. У наблюдения есть прямая ссылка и время проверки.</dd></div>
+        </dl>
+        <p class="note">Сервер связывает утверждение с редакцией, полем и точной цитатой. Если сведений недостаточно, результат помечает, что нужно уточнить.</p>
+      </section>
+
+      <section class="chapter" id="failures" aria-labelledby="failures-title">
+        <div class="chapter-heading">
+          <h2 id="failures-title">Если меняется основание или модель недоступна</h2>
+          <p>Перед показом результата и при применении предложения сервер заново проверяет права доступа и версии зависимых источников.</p>
+        </div>
+        <figure class="scheme decision" aria-labelledby="failures-caption">
+          <figcaption class="scheme-caption" id="failures-caption"><span>Что увидит пользователь после проверки</span></figcaption>
+          <div class="decision-body">
+            <div class="decision-main">
+              <div class="node node-question"><b>Ответ получен, а основания всё ещё доступны и актуальны?</b><span>Проверяются ответ модели, доступ и редакции источников.</span></div>
+            </div>
+            <div class="fork fork-three">
+              <div class="fork-arm"><p class="branch-label">Всё в порядке</p><div class="node node-success"><b>Предложение можно вычитать</b><span>Редактор получает подтверждённые цитаты, список пробелов и решение о сохранении.</span></div></div>
+              <div class="fork-arm"><p class="branch-label">Версия изменилась</p><div class="node node-hold"><b>Нужна повторная сверка</b><span>При новом запуске заново выбирают основание. Уже сохранённый текст видит владелец с отметкой об устаревшем основании.</span></div></div>
+              <div class="fork-arm"><p class="branch-label">Модель недоступна</p><div class="node node-hold"><b>Редактор продолжает вручную</b><span>Можно читать доступные источники и редактировать текст. Повторный запуск требует действия пользователя.</span></div></div>
+            </div>
+          </div>
+        </figure>
+        <p class="note">При закрытии доступа ссылка и цитата закрытого источника исключаются из выдачи. Переход на действующую редакцию требует новой проверки формулировки.</p>
+      </section>
+
+      <section class="chapter" id="privacy" aria-labelledby="privacy-title">
+        <div class="chapter-heading">
+          <h2 id="privacy-title">Личные черновики и рабочие статьи</h2>
+          <p>У автора и сотрудников личные черновики 1.3.0 привязаны к аккаунту. Координатор видит только собственные личные материалы, как и любой другой пользователь.</p>
+        </div>
+        <div class="audience-grid">
+          <article><h3>Личное сохранение</h3><p>Список, отдельный материал и история выдаются владельцу. При прямом запросе чужого идентификатора приложение отвечает, что документ не найден. При обновлении проверяется ожидаемая версия.</p><p>Кнопка копирует уже открытый владельцу текст поста или сценария. После копирования владелец сам решает, куда перенести текст.</p></article>
+          <article><h3>Рабочее согласование статьи</h3><p>Статья проходит действующий маршрут: редактор применяет предложение и сохраняет текст, затем сотрудник с нужным правом передаёт его на согласование. Одобренная редакция становится доступна по правилам библиотеки.</p><p>Посты и сценарии хранятся отдельно. Для передачи их текста редактор использует ручное копирование.</p></article>
+        </div>
+      </section>
+
+      <section class="chapter" id="external" aria-labelledby="external-title">
+        <div class="chapter-heading">
+          <h2 id="external-title">Как проверяют внешние площадки</h2>
+          <p>В проекте 1.3.0 сотрудник вручную запускает проверку по открытому брифу. Работа с публичными площадками отделена от контура подготовки материалов по канону.</p>
+        </div>
+        <figure class="scheme" aria-labelledby="external-caption">
+          <figcaption class="scheme-caption" id="external-caption"><span>Ручной выбор пути размещения</span></figcaption>
+          <ol class="route route-four" role="list">
+            <li><b>Открытый бриф</b><span>Сотрудник выбирает организацию и публичные сведения для сверки.</span></li>
+            <li><b>Разрешённые страницы</b><span>Проверяются официальные сайты и подходящие публичные разделы.</span></li>
+            <li><b>Наблюдения</b><span>Сотрудник видит ссылку, дату проверки и причину совпадения или отметку о неопределённости.</span></li>
+            <li><b>Ручное решение</b><span>Редактор уточняет формат у площадки и решает, как передать материал.</span></li>
+          </ol>
+        </figure>
+        <p class="note">В пилоте адрес и филиал на Яндекс Картах и в 2ГИС проверяются вручную. Возможность и порядок размещения подтверждает владелец профиля или представитель площадки.</p>
+        <div class="actions"><a class="button" href="./index.html#example">К учебному примеру</a><a class="button button-outline" href="https://canon.midis.ru/">Открыть Канон</a></div>
+      </section>
+    </div>
   </main>
-
-  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="./index.html"><img src="./assets/mark.png" alt="" width="40" height="40">Канон</a><p>Путеводитель по справочнику кампуса «Южный Урал»</p></div></footer>
+  <footer class="footer"><div class="frame footer-inner"><a class="brand" href="./index.html" aria-label="Канон, обзор">Канон</a><p>Путеводитель по справочнику кампуса «Южный Урал»</p><a href="#main">К началу страницы</a></div></footer>
 </body>
 </html>

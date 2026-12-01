@@ -3,171 +3,261 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Как вузы кампуса «Южный Урал» подтверждают сведения, а медиакоманды готовят материалы по источникам.">
-  <meta name="theme-color" content="#f5f4ef">
-  <title>Канон — справочник кампуса «Южный Урал»</title>
-  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <meta name="description" content="Как вузы кампуса «Южный Урал» подтверждают сведения, а медиакоманды готовят материалы с проверяемыми источниками.">
+  <meta name="theme-color" content="#f1f5f8">
+  <title>Канон — единый ИИ-агент для медиакоманд</title>
   <link rel="stylesheet" href="./assets/site.css">
-  <script defer src="./assets/motion.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">К содержанию</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="./index.html"><img src="./assets/mark.png" alt="" width="40" height="40">Канон</a>
-      <nav aria-label="Разделы путеводителя">
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="./index.html" aria-label="Канон, обзор">Канон</a>
+      <nav class="page-nav" aria-label="Страницы путеводителя">
         <a href="./index.html" aria-current="page">Обзор</a>
-        <a href="./technical.html">Технические детали</a>
+        <a href="./technical.html">Техническое устройство</a>
       </nav>
+      <a class="masthead-action" href="https://canon.midis.ru/">Открыть Канон</a>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="context">Справочник кампуса «Южный Урал»</p>
-        <h1 id="hero-title">Проверенные сведения о кампусе в одном месте</h1>
-        <p class="lead">Вузы подтверждают сведения, а медиакоманды готовят материалы со ссылками на источники.</p>
-        <div class="actions">
-          <a class="button primary" href="#example">Посмотреть пример</a>
-          <a class="button secondary" href="https://canon.midis.ru/">Открыть Канон</a>
-        </div>
-      </div>
-      <div class="terrain" aria-hidden="true"><img src="./assets/relief.webp" alt="" width="1100" height="1100" fetchpriority="high"></div>
-    </section>
-
-    <section class="wrap section flow" aria-labelledby="how-title">
-      <h2 id="how-title">Как это работает</h2>
-      <ol class="route" role="list">
-        <li><span>Вуз</span><strong>Вносит сведения</strong></li>
-        <li><span>Ответственный</span><strong>Подтверждает редакцию</strong></li>
-        <li><span>Редакция</span><strong>Готовит материал по источникам</strong></li>
-      </ol>
-      <p class="body-text">В 1.3.0 планируется одна карточка на совместный проект, даже если его показывают несколько вузов.</p>
-    </section>
-
-    <section class="example section" aria-labelledby="example" id="demo">
-      <div class="wrap">
-        <div class="example-heading">
-          <div>
-            <p class="context">Учебный пример для обсуждения</p>
-            <h2 id="example" tabindex="-1">Один проект, два вуза</h2>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="frame hero-inner">
+        <div class="hero-copy">
+          <p class="subject">Кампус «Южный Урал»</p>
+          <h1 id="hero-title">Единый <span class="keep-word">ИИ-агент</span> для медиакоманд</h1>
+          <p class="lead">Вузы ведут общую базу знаний о кампусе, ответственные подтверждают сведения, а медиакоманды готовят публикации, опираясь на конкретные редакции источников.</p>
+          <div class="actions">
+            <a class="button" href="#example">Пример согласования</a>
+            <a class="button button-outline" href="./technical.html#architecture">Схема архитектуры</a>
           </div>
-          <button type="button" class="motion-control" data-motion-toggle aria-pressed="false" hidden>Отключить движение</button>
+          <p class="hero-status"><strong>1.2.0</strong> принята <span aria-hidden="true">/</span> <strong>1.3.0</strong> в разработке</p>
         </div>
-        <p class="body-text intro">Вымышленные вузы готовят учебный тренажёр. Выберите, успели ли оба вуза подтвердить сведения, и сравните формулировки для статьи. Такой порядок запланирован для 1.3.0.</p>
 
-        <section class="decision" aria-labelledby="decision-title">
-          <h3 id="decision-title">От карточки к публикации</h3>
-          <details class="episode" name="evidence">
-            <summary><span class="choice-mark" aria-hidden="true"></span>Оба вуза подтвердили</summary>
-            <div class="episode-body">
-              <dl class="trail">
-                <div><dt>Источник</dt><dd>Запись об испытании</dd></div>
-                <div><dt>Ответственные</dt><dd>Представители обоих вузов</dd></div>
-                <div><dt>Решение</dt><dd>Редакция 2 подтверждена</dd></div>
-              </dl>
-              <div class="demo-panels">
-                <div class="demo-card">
-                  <p class="part">Карточка проекта</p>
-                  <h4>Учебный тренажёр «Практикум»</h4>
-                  <dl class="card-fields">
-                    <div><dt>Роли</dt><dd>Вуз А разработал тренажёр, вуз Б подготовил учебные сценарии.</dd></div>
-                    <div><dt>Стадия</dt><dd>Пробное занятие состоялось.</dd></div>
-                    <div><dt>Основание</dt><dd>Учебная запись об испытании, редакция 2.</dd></div>
-                  </dl>
-                </div>
-                <div class="demo-card publication">
-                  <p class="part">Что увидит журналист</p>
-                  <h4>Отрывок статьи</h4>
-                  <blockquote>«Два вуза провели пробное занятие на совместном учебном тренажёре».</blockquote>
-                  <a href="#source-2">На чём основана формулировка<span class="sr-only"> в редакции 2</span></a>
+        <figure class="scheme hero-scheme" aria-labelledby="map-caption">
+          <figcaption class="scheme-caption" id="map-caption"><span>От первичного документа до публикации</span></figcaption>
+          <div class="hero-map">
+            <ol class="map-route" role="list">
+              <li><span class="map-index" aria-hidden="true">01</span><div class="map-box"><strong>Документ или данные вуза</strong><span>Владелец оформляет сведения в карточку</span></div></li>
+              <li><span class="map-index" aria-hidden="true">02</span><div class="map-box"><strong>Утверждённая редакция</strong><span>Ответственные подтверждают факты</span></div></li>
+              <li><span class="map-index" aria-hidden="true">03</span><div class="map-box"><strong>Черновик и ссылки на факты</strong><span>Канон помогает подготовить текст и проверить основания</span></div></li>
+              <li><span class="map-index" aria-hidden="true">04</span><div class="map-box map-end"><strong>Готовый медиаматериал</strong><span>Редакция вычитывает текст и решает, где его разместить</span></div></li>
+            </ol>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <nav class="chapter-nav" aria-label="На этой странице">
+      <div class="frame chapter-links">
+        <a href="#purpose">Назначение</a><a href="#path">Путь материала</a><a href="#structure">База знаний</a><a href="#roles">Роли и права</a><a href="#example">Согласование</a><a href="#skills">Навыки</a><a href="#sources">Источники и площадки</a><a href="#versions">Версии и пилот</a>
+      </div>
+    </nav>
+
+    <div class="frame chapters">
+      <section class="chapter" id="purpose" aria-labelledby="purpose-title">
+        <div class="chapter-heading">
+          <h2 id="purpose-title">Одна база знаний для кампуса</h2>
+          <p>Канон хранит сведения о вузах, проектах, лабораториях и показателях. Общая структура позволяет найти нужную запись, увидеть её происхождение и сослаться на конкретную редакцию.</p>
+        </div>
+        <div class="audience-grid">
+          <article><h3>Управление кампусом</h3><p>Координатор видит, кто отвечает за карточку и чьё подтверждение требуется. История редакций помогает проследить, когда изменились стадия проекта, состав участников или показатель.</p></article>
+          <article><h3>Медиакоманды вузов</h3><p>Редактор ищет подтверждённые сведения, собирает черновик и сверяет формулировки. Факты сохраняют связи с источниками, даже когда один сюжет пересказывают для разных аудиторий.</p></article>
+        </div>
+      </section>
+
+      <section class="chapter" id="path" aria-labelledby="path-title">
+        <div class="chapter-heading">
+          <h2 id="path-title">Путь от документа до материала</h2>
+          <p>Сначала подтверждают сведения в базе, затем проверяют, как эти сведения изложены в тексте. Это два самостоятельных решения с разными ответственными.</p>
+        </div>
+        <figure class="scheme" aria-labelledby="path-caption">
+          <figcaption class="scheme-caption" id="path-caption"><span>Движение сведений и работа редакции</span></figcaption>
+          <ol class="route route-five" role="list">
+            <li><b>Документ</b><span>Вуз предоставляет документ, выдержку или сведения с ясным происхождением.</span></li>
+            <li><b>Карточка</b><span>Автор вносит данные в поля подходящего типа и указывает основание.</span></li>
+            <li><b>Утверждение</b><span>Ответственные проверяют редакцию. Координатор принимает итоговое решение.</span></li>
+            <li><b>Черновик</b><span>Редактор выбирает подтверждённые источники, готовит текст и проверяет его.</span></li>
+            <li><b>Редакционное решение</b><span>Статья проходит рабочее согласование. Размещение на внешней площадке решает редакция.</span></li>
+          </ol>
+        </figure>
+        <p class="note"><strong>Для 1.3.0.</strong> Пробный разбор TXT, DOCX и PDF с текстовым слоем предложит поля карточки и укажет место в документе. Уполномоченный сотрудник вычитает предложение и самостоятельно передаст его на согласование.</p>
+      </section>
+
+      <section class="chapter" id="structure" aria-labelledby="structure-title">
+        <div class="chapter-heading">
+          <h2 id="structure-title">Папка, тип и редакция карточки</h2>
+          <p>Вуз, папка, тип и редакция отвечают на разные вопросы: где искать, куда отнести сведения, какие поля заполнить и на какой текст можно сослаться.</p>
+        </div>
+        <div class="structure-grid">
+          <figure class="scheme tree" aria-labelledby="tree-caption">
+            <figcaption class="scheme-caption" id="tree-caption"><span>Папки выбранного вуза</span></figcaption>
+            <div class="tree-body">
+              <div class="tree-root">Вузы-резиденты кампуса</div>
+              <ul>
+                <li><strong>Выбранный вуз</strong>
+                  <ul>
+                    <li>Паспорт вуза</li>
+                    <li>Инфраструктура</li>
+                    <li>Продукты и проекты</li>
+                    <li>Партнёры и соглашения</li>
+                    <li>Готовые статьи</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </figure>
+          <dl class="reference-list">
+            <div><dt>Папка</dt><dd>Показывает, где сотрудники ищут карточку. В папках вузов-участников можно найти одну общую карточку совместного проекта. Для 1.3.0 предусмотрены более прямые переходы к папкам вузов.</dd></div>
+            <div><dt>Тип</dt><dd>Определяет поля. У проекта это, например, стадия, участники и принадлежность к программе. Для официального документа и показателя действуют свои правила.</dd></div>
+            <div><dt>Редакция</dt><dd>Фиксирует содержание на момент утверждения. Пока правки на проверке, медиакоманда работает с последней утверждённой редакцией, если она существует.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="chapter" id="roles" aria-labelledby="roles-title">
+        <div class="chapter-heading">
+          <h2 id="roles-title">Кто вносит, проверяет и утверждает</h2>
+          <p>Сотрудники работают в пределах полномочий своей роли и назначенной зоны ответственности. Возможности агента и личных постов и сценариев относятся к 1.3.0.</p>
+        </div>
+        <table class="role-matrix" aria-labelledby="roles-title" role="table">
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Роль</th><th scope="col" role="columnheader">База знаний</th><th scope="col" role="columnheader">Согласование карточек</th><th scope="col" role="columnheader">Работа с материалами</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader">Координатор</th>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">База знаний</span>Редактирует карточки, управляет типами и параметрами кампуса.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Согласование карточек</span>Принимает итоговое решение после обязательных подтверждений.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Работа с материалами</span>Может быть согласующим статьи. Личные материалы доступны ему только в собственном аккаунте.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Минобрнауки Челябинской области</th>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">База знаний</span>Читает сведения и направляет запросы владельцам карточек.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Согласование карточек</span>Подтверждает паспорт кампуса и показатели в пределах стратегического процесса.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Работа с материалами</span>Готовит статьи, проверяет тексты и пользуется аналитикой.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">АНО «РИОН»</th>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">База знаний</span>Создаёт проекты и карточки разрешённых пользовательских типов. Редактирует карточки своей зоны, по чужим направляет запросы.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Согласование карточек</span>Подтверждает паспорт кампуса, совместные проекты и назначенные карточки своей зоны.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Работа с материалами</span>Готовит статьи, проверяет тексты и пользуется аналитикой.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">ООО «ЧКК»</th>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">База знаний</span>Создаёт карточки лабораторий и разрешённых пользовательских типов. Редактирует карточки зоны концессионера, по остальным направляет запросы.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Согласование карточек</span>Подтверждает паспорт кампуса и профильные карточки, в том числе по размещению в учебно-научном комплексе.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Работа с материалами</span>Готовит статьи, проверяет тексты и пользуется аналитикой.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Владелец карточки в вузе</th>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">База знаний</span>Создаёт карточки в разрешённой области своего вуза. Редактирует назначенные ему карточки и отвечает на запросы.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Согласование карточек</span>Подтверждает сведения от своего вуза, если назначен ответственным по проекту.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Работа с материалами</span>Готовит материалы. Может согласовать статью своего вуза, если назначен согласующим.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">PR-команда вуза</th>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">База знаний</span>Создаёт карточки черновиками. Может править собственный черновик до первого утверждения.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Согласование карточек</span>По утверждённым карточкам своего вуза направляет запросы владельцу.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Работа с материалами</span>Готовит статьи, проверяет тексты и пользуется аналитикой.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Автор</th>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">База знаний</span>Читает утверждённые сведения.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Согласование карточек</span>Изменение базы, запросы и согласование доступны сотрудникам с соответствующей ролью.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Работа с материалами</span>Проверяет тексты, пользуется обычной аналитикой, готовит и скачивает собственные черновики.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Гость</th>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">База знаний</span>Просматривает утверждённый канон.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Согласование карточек</span>Изменение базы, запросы и согласование доступны сотрудникам с соответствующей ролью.</td>
+              <td role="cell"><span class="mobile-cell-label" aria-hidden="true">Работа с материалами</span>Может проверить текст. Подготовка черновиков, рабочая аналитика и агент требуют персонального доступа.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="chapter" id="example" tabindex="-1" aria-labelledby="example-title">
+        <div class="chapter-heading">
+          <h2 id="example-title">Как согласуют совместный проект</h2>
+          <p>Два вымышленных вуза разрабатывают тренажёр «Практикум». По действующему порядку карточка одна, а подтверждения относятся к конкретной редакции общего описания. На этом же примере можно испытать медиасценарии 1.3.0.</p>
+        </div>
+        <figure class="scheme decision" aria-labelledby="decision-caption">
+          <figcaption class="scheme-caption" id="decision-caption"><span>Подтверждения и решение по новой редакции</span></figcaption>
+          <div class="decision-body">
+            <div class="decision-main">
+              <div class="node node-plain"><b>Новая редакция карточки</b><span>Ответственный добавляет запись о пробном занятии.</span></div>
+              <div class="vertical-link" aria-hidden="true"></div>
+              <div class="node node-question"><b>Получены все обязательные подтверждения?</b><span>Назначенные владельцы от каждого вуза и АНО «РИОН». Для отдельных карточек участвуют и другие профильные стороны.</span></div>
+            </div>
+            <div class="fork">
+              <div class="fork-arm"><p class="branch-label">Нет</p><div class="node"><b>Сведения остаются на проверке</b><span>Редакция использует прежнюю утверждённую версию. У новой карточки общедоступного основания ещё нет.</span></div></div>
+              <div class="fork-arm"><p class="branch-label">Да</p><div class="node"><b>Координатор принимает решение</b><span>Он проверяет полноту и либо утверждает редакцию, либо отклоняет её с комментарием.</span></div>
+                <div class="subfork">
+                  <div class="fork-arm"><p class="branch-label">Утверждена</p><div class="node node-success"><b>Новая версия доступна редакции</b></div></div>
+                  <div class="fork-arm"><p class="branch-label">Отклонена</p><div class="node node-hold"><b>Владелец уточняет сведения</b></div></div>
                 </div>
               </div>
             </div>
+          </div>
+        </figure>
+        <p class="note">Если сведения изменились во время проверки, прежние подтверждения сбрасываются. Участники получают на рассмотрение изменённую редакцию.</p>
+        <div class="example">
+          <h3>Как меняется фраза в статье</h3>
+          <p>Откройте один из исходов и сравните текст с учебным источником.</p>
+          <details class="disclosure" name="project-outcome" open>
+            <summary>Одного подтверждения вуза пока нет</summary>
+            <div class="disclosure-content"><blockquote>«Два вуза готовят пробное занятие на совместном учебном тренажёре».</blockquote><p><strong id="source-1" tabindex="-1">Источник: редакция 1, запись о подготовке.</strong> В вузе А разрабатывают тренажёр, в вузе Б готовят учебные сценарии. В действующей редакции занятие запланировано.</p></div>
           </details>
-
-          <details class="episode" name="evidence">
-            <summary><span class="choice-mark" aria-hidden="true"></span>Второе подтверждение ещё ожидается</summary>
-            <div class="episode-body">
-              <dl class="trail">
-                <div><dt>Источник</dt><dd>Запись об испытании ещё проверяют</dd></div>
-                <div><dt>Ответственные</dt><dd>Вуз А подтвердил новую запись, вуз Б ещё проверяет её</dd></div>
-                <div><dt>Решение</dt><dd>Действует редакция 1</dd></div>
-              </dl>
-              <div class="demo-panels">
-                <div class="demo-card">
-                  <p class="part">Карточка проекта</p>
-                  <h4>Учебный тренажёр «Практикум»</h4>
-                  <dl class="card-fields">
-                    <div><dt>Роли</dt><dd>Вуз А разрабатывает тренажёр, вуз Б готовит учебные сценарии.</dd></div>
-                    <div><dt>Стадия</dt><dd>Пробное занятие запланировано.</dd></div>
-                    <div><dt>Основание</dt><dd>Учебная запись о подготовке, редакция 1.</dd></div>
-                  </dl>
-                </div>
-                <div class="demo-card publication">
-                  <p class="part">Что увидит журналист</p>
-                  <h4>Отрывок статьи</h4>
-                  <blockquote>«Два вуза готовят пробное занятие на совместном учебном тренажёре».</blockquote>
-                  <a href="#source-1">На чём основана формулировка<span class="sr-only"> в редакции 1</span></a>
-                </div>
-              </div>
-            </div>
+          <details class="disclosure" name="project-outcome">
+            <summary>Все подтверждения получены, координатор утвердил версию</summary>
+            <div class="disclosure-content"><blockquote>«Два вуза провели пробное занятие на совместном учебном тренажёре».</blockquote><p><strong id="source-2" tabindex="-1">Источник: редакция 2, запись об испытании.</strong> Вуз А разработал тренажёр, вуз Б подготовил учебные сценарии. Подтверждённая запись сообщает, что занятие состоялось.</p></div>
           </details>
-        </section>
-
-        <p class="body-text demo-note">Редакция использует последнюю редакцию, которую подтвердили оба вуза. После первого подтверждения сведения о состоявшемся занятии ещё проверяются.</p>
-        <div class="sources" role="group" aria-label="Учебные источники">
-          <section aria-labelledby="source-1">
-            <h3 id="source-1" tabindex="-1">Редакция 1 · Подготовка</h3>
-            <p>Оба вуза подтвердили план пробного занятия. На дату записи занятие только готовили.</p>
-          </section>
-          <section aria-labelledby="source-2">
-            <h3 id="source-2" tabindex="-1">Редакция 2 · Испытание</h3>
-            <p>Запись сообщает о проведённом занятии. Сведения доступны для статьи, когда оба вуза подтвердят эту редакцию.</p>
-          </section>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="wrap section releases" aria-labelledby="versions-title">
-      <h2 id="versions-title">Возможности по версиям</h2>
-      <div class="release-grid">
-        <section class="release" aria-labelledby="live-title">
-          <p class="version">1.2.0</p>
-          <h3 id="live-title">Работает в 1.2.0</h3>
-          <ul>
-            <li>Карточки и история редакций.</li>
-            <li>Официальные документы и ссылки на их редакции. Плановые и фактические показатели подтверждаются отдельно.</li>
-            <li>Проверка текста, черновики статей и согласование по ролям.</li>
-          </ul>
-        </section>
-        <section class="release future" aria-labelledby="future-title">
-          <p class="version">1.3.0</p>
-          <h3 id="future-title">Запланировано для 1.3.0</h3>
-          <ul>
-            <li>Посты и сценарии роликов по подтверждённым карточкам. Их черновики увидит только автор.</li>
-            <li>Пять дополнительных действий редактора и более простая навигация вузов.</li>
-            <li>Пробный разбор документов перед согласованием и поиск площадок, где можно рассказать о проекте.</li>
-          </ul>
-        </section>
-      </div>
-    </section>
+      <section class="chapter" id="skills" aria-labelledby="skills-title">
+        <div class="chapter-heading">
+          <h2 id="skills-title">Что редактор может поручить агенту</h2>
+          <p>В 1.3.0 запланированы личные черновики постов и видеосценариев, а также пять специальных действий. Пользователь выбирает задачу, уточняет аудиторию и проверяет результат вместе с источниками.</p>
+        </div>
+        <div class="skill-layout">
+          <div class="format-note"><h3>Форматы материалов</h3><p><b>Статья.</b> Действующий редактор с отдельным согласованием и библиотекой утверждённых статей.</p><p><b>Пост.</b> Заголовок, канал и основной текст. Основания хранятся отдельно от копируемого текста.</p><p><b>Видеосценарий.</b> Сцены по времени, кадры, реплики и титры.</p></div>
+          <div class="disclosure-group">
+            <details class="disclosure" name="editor-skill" open><summary>Собрать справку</summary><div class="disclosure-content"><p>По карточкам выбранного периода агент собирает справку о теме, её стадии и участниках. Для чисел указывает единицы измерения, период и основание.</p></div></details>
+            <details class="disclosure" name="editor-skill"><summary>Подготовить вопросы для интервью</summary><div class="disclosure-content"><p>По цели, аудитории и роли собеседника предлагает темы и уточняющие вопросы. Формулировки опираются на подтверждённые сведения о проекте и собеседнике.</p></div></details>
+            <details class="disclosure" name="editor-skill"><summary>Сделать тезисы для выступления</summary><div class="disclosure-content"><p>Предлагает вступление, основные тезисы и итог с учётом длительности. Сохраняет вклад участников и подтверждённую стадию проекта.</p></div></details>
+            <details class="disclosure" name="editor-skill"><summary>Объяснить для другой аудитории</summary><div class="disclosure-content"><p>Адаптирует свой текст или утверждённый блок статьи для выбранной аудитории. Сохраняет роли, даты, значения и различие между планом и фактом.</p></div></details>
+            <details class="disclosure" name="editor-skill"><summary>Найти, чего не хватает</summary><div class="disclosure-content"><p>Собирает вопросы, которые предстоит уточнить, указывает основания и предлагает ответственного, когда его роль известна.</p></div></details>
+          </div>
+        </div>
+      </section>
 
-    <section class="wrap section agenda" aria-labelledby="agenda-title">
-      <h2 id="agenda-title">Что нужно согласовать</h2>
-      <ol>
-        <li>Кто подтверждает сведения о совместных проектах?</li>
-        <li>Какой документ взять для пробного разбора?</li>
-        <li>Какие редакционные правила и примеры поста и сценария возьмём для пилота?</li>
-      </ol>
-      <div class="actions">
-        <a class="button primary" href="https://canon.midis.ru/">Открыть Канон</a>
-        <a class="button secondary" href="./technical.html">Технические детали</a>
-      </div>
-    </section>
+      <section class="chapter" id="sources" aria-labelledby="sources-title">
+        <div class="chapter-heading">
+          <h2 id="sources-title">Как проверяют факты и площадки</h2>
+          <p>Источник подтверждает содержание материала. Площадка определяет, где уместно его разместить. Для каждой задачи редактор принимает своё решение.</p>
+        </div>
+        <div class="audience-grid">
+          <article><h3>Для текста</h3><p>Откройте ссылку из результата, сверьте название, роли, стадию, срок и число. У показателя проверьте период, единицу измерения и вид значения: план или факт. По официальному документу сверяйте нужную редакцию и пункт.</p><p>Бриф, собственный черновик и прикреплённый файл помогают сформулировать задачу. Для официального утверждения требуется действующее основание в базе.</p></article>
+          <article><h3>Для размещения</h3><p>В 1.3.0 раздел «Где рассказать» задуман как ручной запуск по открытому брифу. По сайту вуза, партнёра или СМИ сотрудник проверяет раздел, точную ссылку, признак тематического совпадения и дату наблюдения.</p><p>Яндекс Карты и 2ГИС в пилоте сверяют вручную по публичным ссылкам. Сотрудник отдельно подтверждает адрес и филиал и уточняет у площадки допустимый формат размещения.</p></article>
+        </div>
+        <p class="note">Внешняя страница может измениться или стать недоступной. Если данных мало или источники расходятся, сотрудник сверяет официальную страницу и связывается с редакцией площадки.</p>
+      </section>
+
+      <section class="chapter" id="versions" aria-labelledby="versions-title">
+        <div class="chapter-heading">
+          <h2 id="versions-title">Возможности по версиям</h2>
+          <p>За основу путеводителя взята принятая версия 1.2.0. Возможности 1.3.0 показаны как сценарии разработки и пилота.</p>
+        </div>
+        <div class="version-grid">
+          <article><p class="version-tag">1.2.0 <span>Принята</span></p><h3>База знаний и редакционный процесс</h3><p>Карточки и история редакций, единая карточка совместного проекта с подтверждением участников, официальные документы, раздельное подтверждение плана и факта, проверка текста и согласование статей.</p></article>
+          <article><p class="version-tag">1.3.0 <span>В разработке</span></p><h3>Единая среда для медиазадач</h3><p>Обновлённый редактор, личные посты и видеосценарии, пять навыков агента, пробный разбор документов и поиск площадок с ручным решением редактора.</p></article>
+        </div>
+        <div class="pilot"><h3>Что подготовить для пилота</h3><ol><li>Назначить владельцев карточек и ответственных за подтверждение от каждого вуза.</li><li>Выбрать документ и совместный проект для проверки полного маршрута.</li><li>Согласовать редакционные требования и примеры поста и видеосценария.</li></ol></div>
+        <div class="actions"><a class="button" href="https://canon.midis.ru/">Открыть Канон</a><a class="button button-outline" href="./technical.html">Техническое устройство</a></div>
+      </section>
+    </div>
   </main>
-
-  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="./index.html"><img src="./assets/mark.png" alt="" width="40" height="40">Канон</a><p>Путеводитель по справочнику кампуса «Южный Урал»</p></div></footer>
+  <footer class="footer"><div class="frame footer-inner"><a class="brand" href="./index.html" aria-label="Канон, обзор">Канон</a><p>Путеводитель по справочнику кампуса «Южный Урал»</p><a href="#main">К началу страницы</a></div></footer>
 </body>
 </html>

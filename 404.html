@@ -6,20 +6,30 @@
   <meta name="robots" content="noindex">
   <title>Страница не найдена — Канон</title>
   <style>
-    body { margin: 0; background: #f5f4ef; color: #102332; font: 1.125rem/1.6 system-ui, sans-serif; }
-    main { width: min(42rem, calc(100% - 2rem)); margin: clamp(4rem, 11vw, 9rem) auto; }
-    h1 { font-size: clamp(2.2rem, 8vw, 4rem); line-height: 1.05; margin: .35em 0; }
-    a { color: #174c69; display: inline-flex; align-items: center; min-height: 2.75rem; margin-right: 1rem; text-underline-offset: .2em; }
-    a:focus-visible { outline: 3px solid #174c69; outline-offset: 3px; }
+    body { margin: 0; background: #f1f5f8; color: #17283d; font: 1.05rem/1.6 "Segoe UI", sans-serif; }
+    header { background: white; border-block-end: 1px solid #c7d4e2; }
+    header a, main { width: min(45rem, calc(100% - 2rem)); margin-inline: auto; }
+    header a { display: flex; align-items: center; min-height: 4.5rem; color: #17283d; font-size: 1.65rem; font-weight: 720; letter-spacing: -.06em; text-decoration: none; }
+    main { margin-block: clamp(4rem, 11vw, 8rem); }
+    h1 { font-size: clamp(2.25rem, 8vw, 4.4rem); line-height: 1.03; letter-spacing: -.055em; margin: .22em 0 .4em; }
+    p { max-width: 46ch; color: #41536a; }
+    .code { color: #204e86; font-size: .9rem; font-weight: 700; }
+    nav { display: flex; flex-wrap: wrap; gap: .55rem 1rem; }
+    nav a { color: #204e86; display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: .23em; }
+    a:focus-visible { outline: 3px solid #204e86; outline-offset: 3px; }
   </style>
 </head>
 <body>
+  <header><a href="/canon-guide/" aria-label="Канон, обзор">Канон</a></header>
   <main>
-    <p>Канон · 404</p>
+    <p class="code">Ошибка 404</p>
     <h1>Страница не найдена</h1>
-    <p>Перейдите к обзору путеводителя или сразу откройте учебный пример.</p>
-    <a href="/canon-guide/">К обзору</a>
-    <a href="/canon-guide/index.html#example">К учебному примеру</a>
+    <p>В путеводителе можно открыть обзор, техническое описание или учебный пример совместного проекта.</p>
+    <nav aria-label="Страницы путеводителя">
+      <a href="/canon-guide/">К обзору</a>
+      <a href="/canon-guide/technical.html">Техническое устройство</a>
+      <a href="/canon-guide/index.html#example">К учебному примеру</a>
+    </nav>
   </main>
 </body>
 </html>
