@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Как вузы кампуса «Южный Урал» подтверждают сведения, а медиакоманды готовят материалы по источникам.">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Канон — справочник кампуса «Южный Урал»</title>
+  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./index.html"><img src="./assets/mark.png" alt="" width="40" height="40">Канон</a>
+      <nav aria-label="Разделы путеводителя">
+        <a href="./index.html" aria-current="page">Обзор</a>
+        <a href="./technical.html">Технические детали</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="context">Справочник кампуса «Южный Урал»</p>
+        <h1 id="hero-title">Проверенные сведения о кампусе в одном месте</h1>
+        <p class="lead">Вузы подтверждают сведения, а медиакоманды готовят материалы со ссылками на источники.</p>
+        <div class="actions">
+          <a class="button primary" href="#example">Посмотреть пример</a>
+          <a class="button secondary" href="https://canon.midis.ru/">Открыть Канон</a>
+        </div>
+      </div>
+      <div class="terrain" aria-hidden="true"><img src="./assets/relief.webp" alt="" width="1100" height="1100" fetchpriority="high"></div>
+    </section>
+
+    <section class="wrap section flow" aria-labelledby="how-title">
+      <h2 id="how-title">Как это работает</h2>
+      <ol class="route" role="list">
+        <li><span>Вуз</span><strong>Вносит сведения</strong></li>
+        <li><span>Ответственный</span><strong>Подтверждает редакцию</strong></li>
+        <li><span>Редакция</span><strong>Готовит материал по источникам</strong></li>
+      </ol>
+      <p class="body-text">В 1.3.0 планируется одна карточка на совместный проект, даже если его показывают несколько вузов.</p>
+    </section>
+
+    <section class="example section" aria-labelledby="example" id="demo">
+      <div class="wrap">
+        <div class="example-heading">
+          <div>
+            <p class="context">Учебный пример для обсуждения</p>
+            <h2 id="example" tabindex="-1">Один проект, два вуза</h2>
+          </div>
+          <button type="button" class="motion-control" data-motion-toggle aria-pressed="false" hidden>Отключить движение</button>
+        </div>
+        <p class="body-text intro">Вымышленные вузы готовят учебный тренажёр. Выберите, успели ли оба вуза подтвердить сведения, и сравните формулировки для статьи. Такой порядок запланирован для 1.3.0.</p>
+
+        <section class="decision" aria-labelledby="decision-title">
+          <h3 id="decision-title">От карточки к публикации</h3>
+          <details class="episode" name="evidence">
+            <summary><span class="choice-mark" aria-hidden="true"></span>Оба вуза подтвердили</summary>
+            <div class="episode-body">
+              <dl class="trail">
+                <div><dt>Источник</dt><dd>Запись об испытании</dd></div>
+                <div><dt>Ответственные</dt><dd>Представители обоих вузов</dd></div>
+                <div><dt>Решение</dt><dd>Редакция 2 подтверждена</dd></div>
+              </dl>
+              <div class="demo-panels">
+                <div class="demo-card">
+                  <p class="part">Карточка проекта</p>
+                  <h4>Учебный тренажёр «Практикум»</h4>
+                  <dl class="card-fields">
+                    <div><dt>Роли</dt><dd>Вуз А разработал тренажёр, вуз Б подготовил учебные сценарии.</dd></div>
+                    <div><dt>Стадия</dt><dd>Пробное занятие состоялось.</dd></div>
+                    <div><dt>Основание</dt><dd>Учебная запись об испытании, редакция 2.</dd></div>
+                  </dl>
+                </div>
+                <div class="demo-card publication">
+                  <p class="part">Что увидит журналист</p>
+                  <h4>Отрывок статьи</h4>
+                  <blockquote>«Два вуза провели пробное занятие на совместном учебном тренажёре».</blockquote>
+                  <a href="#source-2">На чём основана формулировка<span class="sr-only"> в редакции 2</span></a>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="episode" name="evidence">
+            <summary><span class="choice-mark" aria-hidden="true"></span>Второе подтверждение ещё ожидается</summary>
+            <div class="episode-body">
+              <dl class="trail">
+                <div><dt>Источник</dt><dd>Запись об испытании ещё проверяют</dd></div>
+                <div><dt>Ответственные</dt><dd>Вуз А подтвердил новую запись, вуз Б ещё проверяет её</dd></div>
+                <div><dt>Решение</dt><dd>Действует редакция 1</dd></div>
+              </dl>
+              <div class="demo-panels">
+                <div class="demo-card">
+                  <p class="part">Карточка проекта</p>
+                  <h4>Учебный тренажёр «Практикум»</h4>
+                  <dl class="card-fields">
+                    <div><dt>Роли</dt><dd>Вуз А разрабатывает тренажёр, вуз Б готовит учебные сценарии.</dd></div>
+                    <div><dt>Стадия</dt><dd>Пробное занятие запланировано.</dd></div>
+                    <div><dt>Основание</dt><dd>Учебная запись о подготовке, редакция 1.</dd></div>
+                  </dl>
+                </div>
+                <div class="demo-card publication">
+                  <p class="part">Что увидит журналист</p>
+                  <h4>Отрывок статьи</h4>
+                  <blockquote>«Два вуза готовят пробное занятие на совместном учебном тренажёре».</blockquote>
+                  <a href="#source-1">На чём основана формулировка<span class="sr-only"> в редакции 1</span></a>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <p class="body-text demo-note">Редакция использует последнюю редакцию, которую подтвердили оба вуза. После первого подтверждения сведения о состоявшемся занятии ещё проверяются.</p>
+        <div class="sources" role="group" aria-label="Учебные источники">
+          <section aria-labelledby="source-1">
+            <h3 id="source-1" tabindex="-1">Редакция 1 · Подготовка</h3>
+            <p>Оба вуза подтвердили план пробного занятия. На дату записи занятие только готовили.</p>
+          </section>
+          <section aria-labelledby="source-2">
+            <h3 id="source-2" tabindex="-1">Редакция 2 · Испытание</h3>
+            <p>Запись сообщает о проведённом занятии. Сведения доступны для статьи, когда оба вуза подтвердят эту редакцию.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section releases" aria-labelledby="versions-title">
+      <h2 id="versions-title">Возможности по версиям</h2>
+      <div class="release-grid">
+        <section class="release" aria-labelledby="live-title">
+          <p class="version">1.2.0</p>
+          <h3 id="live-title">Работает в 1.2.0</h3>
+          <ul>
+            <li>Карточки и история редакций.</li>
+            <li>Официальные документы и ссылки на их редакции. Плановые и фактические показатели подтверждаются отдельно.</li>
+            <li>Проверка текста, черновики статей и согласование по ролям.</li>
+          </ul>
+        </section>
+        <section class="release future" aria-labelledby="future-title">
+          <p class="version">1.3.0</p>
+          <h3 id="future-title">Запланировано для 1.3.0</h3>
+          <ul>
+            <li>Посты и сценарии роликов по подтверждённым карточкам. Их черновики увидит только автор.</li>
+            <li>Пять дополнительных действий редактора и более простая навигация вузов.</li>
+            <li>Пробный разбор документов перед согласованием и поиск площадок, где можно рассказать о проекте.</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="wrap section agenda" aria-labelledby="agenda-title">
+      <h2 id="agenda-title">Что нужно согласовать</h2>
+      <ol>
+        <li>Кто подтверждает сведения о совместных проектах?</li>
+        <li>Какой документ взять для пробного разбора?</li>
+        <li>Какие редакционные правила и примеры поста и сценария возьмём для пилота?</li>
+      </ol>
+      <div class="actions">
+        <a class="button primary" href="https://canon.midis.ru/">Открыть Канон</a>
+        <a class="button secondary" href="./technical.html">Технические детали</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="./index.html"><img src="./assets/mark.png" alt="" width="40" height="40">Канон</a><p>Путеводитель по справочнику кампуса «Южный Урал»</p></div></footer>
+</body>
+</html>

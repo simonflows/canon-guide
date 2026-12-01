@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Как устроены карточки, версии источников, доступ и согласование материалов в Каноне.">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Как устроен Канон</title>
+  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./index.html"><img src="./assets/mark.png" alt="" width="40" height="40">Канон</a>
+      <nav aria-label="Разделы путеводителя">
+        <a href="./index.html">Обзор</a>
+        <a href="./technical.html" aria-current="page">Технические детали</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="wrap technical-hero" aria-labelledby="technical-title">
+      <p class="context">Технические детали</p>
+      <h1 id="technical-title">Как устроен Канон</h1>
+      <p class="lead">Карточка связывает сведения с редакцией источника. По этой записи редактор может проверить, откуда взялась формулировка в статье.</p>
+      <a class="button secondary" href="./index.html">Назад к обзору</a>
+    </section>
+
+    <section class="technical-route section" aria-labelledby="route-title">
+      <div class="wrap">
+        <p class="context">Работает в 1.2.0</p>
+        <h2 id="route-title">От источника до согласования</h2>
+        <p class="body-text intro">Откройте любой шаг, чтобы узнать, что происходит на нём.</p>
+        <ol class="technical-steps" role="list">
+          <li><details open><summary>Карточка</summary><p>Сотрудник вуза вносит сведения о проекте или объекте. Карточка связывает описание с источником.</p></details></li>
+          <li><details><summary>Версия источника</summary><p>Уполномоченный сотрудник подтверждает нужную редакцию. История сохраняет предыдущие редакции.</p></details></li>
+          <li><details><summary>Черновик</summary><p>Редактор готовит статью по выбранным сведениям. Ссылка ведёт к редакции источника, на которой основан текст.</p></details></li>
+          <li><details><summary>Проверка и согласование</summary><p>Редактор сверяет текст с источниками. Сотрудник с правом согласования принимает решение по статье.</p></details></li>
+        </ol>
+        <p class="body-text demo-note">Сведения вносят в карточку, затем подтверждают источник. На его основе готовят черновик, проверяют формулировки и согласуют статью.</p>
+      </div>
+    </section>
+
+    <section class="wrap section technical-notes" aria-labelledby="roles-title">
+      <h2 id="roles-title">Роли, история и доступ</h2>
+      <dl class="explain-list">
+        <div><dt>Кто подтверждает</dt><dd>За сведения отвечает сотрудник с нужным правом. Согласование сведений и согласование статьи — отдельные решения.</dd></div>
+        <div><dt>Что остаётся в истории</dt><dd>Связь с нужной редакцией источника остаётся доступной при проверке материала. Плановый показатель показывает цель, фактический — подтверждённый результат за период.</dd></div>
+        <div><dt>Кто что видит</dt><dd>Канон работает как веб-приложение. Доступ к рабочим материалам определяется ролью. Этот путеводитель открыт отдельно от рабочего сервиса и показывает учебный пример.</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap section technical-notes planned" aria-labelledby="planned-title">
+      <p class="context">Запланировано для 1.3.0</p>
+      <h2 id="planned-title">Что добавится в рабочий процесс</h2>
+      <dl class="explain-list">
+        <div><dt>Совместный проект</dt><dd>Планируется одна карточка для папок обоих вузов. Если для новой редакции требуются оба подтверждения, до второго действует прежняя утверждённая редакция. <a href="./index.html#example">Посмотреть учебный пример</a>.</dd></div>
+        <div><dt>Личные черновики</dt><dd>Черновики постов и сценариев увидит только их автор. Отправка или публикация материала потребует отдельного действия редакции.</dd></div>
+        <div><dt>Разбор документов</dt><dd>Сотрудник сможет извлечь сведения из документа и предложить карточку. Официальной запись станет после согласования.</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="button primary" href="./index.html">Назад к обзору</a>
+        <a class="button secondary" href="https://canon.midis.ru/">Открыть Канон</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="./index.html"><img src="./assets/mark.png" alt="" width="40" height="40">Канон</a><p>Путеводитель по справочнику кампуса «Южный Урал»</p></div></footer>
+</body>
+</html>
