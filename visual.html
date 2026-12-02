@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f2">
+  <meta name="description" content="Знак, палитра, шрифты и топографические линии интерфейса Канона 1.5.0.">
+  <title>Визуальная система Канона 1.5.0</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/site.css">
+  <link rel="stylesheet" href="./assets/visual.css">
+  <script defer src="./assets/guide.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="./index.html" aria-label="Канон, обзор"><svg class="canon-brand-mark" width="32" height="32" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="./assets/favicon.svg#foot"></use><use href="./assets/favicon.svg#spine"></use><use href="./assets/favicon.svg#arm"></use></svg>Канон</a>
+      <nav class="page-nav" aria-label="Страницы путеводителя">
+        <a href="./index.html">Обзор</a>
+        <a href="./technical.html">Устройство</a>
+        <a href="./visual.html" aria-current="page">Визуальная система</a>
+      </nav>
+      <fieldset class="reading-mode">
+        <legend class="sr-only">Объём описания</legend>
+        <input type="radio" name="reading-mode" id="mode-brief" value="brief" checked>
+        <label for="mode-brief">Кратко</label>
+        <input type="radio" name="reading-mode" id="mode-detailed" value="detailed">
+        <label for="mode-detailed">Подробно</label>
+      </fieldset>
+    </div>
+  </header>
+
+  <main id="main" class="frame visual-page" tabindex="-1">
+    <div class="visual-intro">
+      <h1>Визуальная система</h1>
+      <p>Знак, шрифт и движение в интерфейсе Канона&nbsp;1.5.0.</p>
+    </div>
+
+    <div class="visual-grid">
+      <section class="visual-tile mark-tile" aria-labelledby="mark-title">
+        <div class="mark-stage">
+          <div class="mark-grid" aria-hidden="true"></div>
+          <svg id="mark-preview" class="canon-brand-mark visual-mark" width="200" height="200" viewBox="0 0 48 48" role="img" aria-label="Логотип Канона в виде буквы К" focusable="false">
+            <use href="./assets/favicon.svg#foot"></use>
+            <use href="./assets/favicon.svg#spine"></use>
+            <use href="./assets/favicon.svg#arm"></use>
+          </svg>
+        </div>
+        <div class="visual-caption mark-caption">
+          <div>
+            <h2 id="mark-title">Знак Канона</h2>
+            <p>Три штриха складываются в «К» — первую букву названия «Канон». Этот знак связывает приложение с его документацией.</p>
+            <p data-detailed>При наведении на знак в шапке или при фокусе с клавиатуры три штриха расходятся и возвращаются на место.</p>
+          </div>
+          <button type="button" class="mark-replay" data-replay-mark aria-controls="mark-preview" hidden>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a7 7 0 1 1-.2 7.7M6 3.5V8h4.5"/></svg>
+            Показать движение
+          </button>
+        </div>
+      </section>
+
+      <section class="visual-tile palette-tile" aria-labelledby="palette-title">
+        <div class="visual-caption">
+          <h2 id="palette-title">Палитра</h2>
+          <p>Цвета светлой темы в рабочих разделах.</p>
+        </div>
+        <ul class="visual-swatches">
+          <li class="swatch-paper"><span>Фон</span><code>#FBFAFC</code></li>
+          <li class="swatch-ink"><span>Текст</span><code>#251C39</code></li>
+          <li class="swatch-lavender"><span>Подложка</span><code>#EEE8F8</code></li>
+          <li class="swatch-indigo"><span>Акцент</span><code>#4B3184</code></li>
+        </ul>
+        <div class="visual-caption swatches-detail" data-detailed>
+          <p>Лавандовая подложка выделяет второстепенные элементы. Фиолетовый используется для основных действий и ссылок в рабочих разделах.</p>
+        </div>
+      </section>
+
+      <section class="visual-tile contours-tile" aria-labelledby="contours-title">
+        <div class="contours-stage">
+          <img src="./assets/canon-contours.svg" alt="" width="960" height="420">
+          <span aria-hidden="true">Южный Урал</span>
+        </div>
+        <div class="visual-caption">
+          <h2 id="contours-title">Топографические линии</h2>
+          <p>Фоновый рисунок главной страницы справочника.</p>
+          <p data-detailed>Две группы контуров обрамляют заголовок по краям. В приложении линии плавно меняют форму.</p>
+        </div>
+      </section>
+
+      <section class="visual-tile typography-tile" aria-labelledby="type-title">
+        <div class="visual-caption">
+          <h2 id="type-title">Типографика</h2>
+          <p>Шрифты интерфейса с кириллицей.</p>
+        </div>
+        <dl class="type-specimens">
+          <div>
+            <dt>Onest</dt>
+            <dd class="type-onest">Справочник кампуса</dd>
+          </div>
+          <div>
+            <dt>JetBrains Mono</dt>
+            <dd class="type-mono">Аккаунт автора</dd>
+          </div>
+        </dl>
+        <div class="visual-caption type-detail" data-detailed>
+          <p>Onest используется в заголовках и основном тексте. JetBrains Mono встречается в коротких подписях, например на экране входа.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="frame footer-inner">
+      <a class="brand" href="./index.html" aria-label="Канон, обзор"><svg class="canon-brand-mark" width="32" height="32" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="./assets/favicon.svg#foot"></use><use href="./assets/favicon.svg#spine"></use><use href="./assets/favicon.svg#arm"></use></svg>Канон</a>
+      <p>Путеводитель по справочнику кампуса «Южный Урал»</p>
+      <a href="#main">К началу страницы</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -5,22 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Страница не найдена — Канон</title>
+  <link rel="icon" type="image/svg+xml" href="/canon-guide/assets/favicon.svg">
+  <link rel="stylesheet" href="/canon-guide/assets/site.css">
   <style>
-    body { margin: 0; background: #f1f5f8; color: #17283d; font: 1.05rem/1.6 "Segoe UI", sans-serif; }
-    header { background: white; border-block-end: 1px solid #c7d4e2; }
+    @font-face { font-family: Onest; src: url("/canon-guide/assets/onest-cyrillic.woff2") format("woff2"); font-display: swap; font-weight: 100 900; unicode-range: U+0400-045F; }
+    @font-face { font-family: Onest; src: url("/canon-guide/assets/onest-latin.woff2") format("woff2"); font-display: swap; font-weight: 100 900; unicode-range: U+0000-00FF; }
+    body { margin: 0; background: #f9f7f3; color: #26223d; font: 1.05rem/1.6 Onest, "Segoe UI", sans-serif; }
+    header { border-block-end: 1px solid #d7d0e1; }
     header a, main { width: min(45rem, calc(100% - 2rem)); margin-inline: auto; }
-    header a { display: flex; align-items: center; min-height: 4.5rem; color: #17283d; font-size: 1.65rem; font-weight: 720; letter-spacing: -.06em; text-decoration: none; }
+    header a { display: flex; align-items: center; min-height: 4.5rem; color: #26223d; font-size: 1.45rem; font-weight: 720; letter-spacing: -.035em; text-decoration: none; }
     main { margin-block: clamp(4rem, 11vw, 8rem); }
-    h1 { font-size: clamp(2.25rem, 8vw, 4.4rem); line-height: 1.03; letter-spacing: -.055em; margin: .22em 0 .4em; }
-    p { max-width: 46ch; color: #41536a; }
-    .code { color: #204e86; font-size: .9rem; font-weight: 700; }
+    h1 { font-size: clamp(2.25rem, 8vw, 4.4rem); line-height: 1.03; letter-spacing: -.04em; margin: .22em 0 .4em; }
+    p { max-width: 46ch; color: #514968; }
+    .code { color: #493375; font-size: .9rem; font-weight: 700; }
     nav { display: flex; flex-wrap: wrap; gap: .55rem 1rem; }
-    nav a { color: #204e86; display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: .23em; }
-    a:focus-visible { outline: 3px solid #204e86; outline-offset: 3px; }
+    nav a { color: #493375; display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: .23em; }
+    a:focus-visible { outline: 2px solid #6a429f; outline-offset: 3px; }
+  header a { display:inline-flex; align-items:center; gap:.6rem; }
   </style>
 </head>
 <body>
-  <header><a href="/canon-guide/" aria-label="Канон, обзор">Канон</a></header>
+  <header><a href="/canon-guide/" aria-label="Канон, обзор"><svg class="canon-brand-mark" width="30" height="30" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="/canon-guide/assets/favicon.svg#foot"></use><use href="/canon-guide/assets/favicon.svg#spine"></use><use href="/canon-guide/assets/favicon.svg#arm"></use></svg>Канон</a></header>
   <main>
     <p class="code">Ошибка 404</p>
     <h1>Страница не найдена</h1>
@@ -28,7 +33,7 @@
     <nav aria-label="Страницы путеводителя">
       <a href="/canon-guide/">К обзору</a>
       <a href="/canon-guide/technical.html">Техническое устройство</a>
-      <a href="/canon-guide/index.html#example">К учебному примеру</a>
+      <a href="/canon-guide/index.html#worked-example">К учебному примеру</a>
     </nav>
   </main>
 </body>
